@@ -4,7 +4,7 @@
 Customer churn is one of the most critical challenges faced by subscription-based businesses. Retaining existing customers is often more cost-effective than acquiring new ones, making churn prediction an essential business tool.  
 
 This project leverages data from **7,043 customers** of a telecommunications company in California (Q2 2022).  
-Each record contains information on customer demographics, location, tenure, subscribed services, and their status in that quarter (🔻 *churned*, ✅ *stayed*, or ➕ *joined*).  
+Each record contains information on customer demographics, location, tenure, subscribed services, and their status in that quarter ( *churned*, *stayed*, or *joined*).  
 
 To complement this, a **Zip Code Population** dataset provides additional context on the estimated populations for California zip codes present in the churn dataset.
 
@@ -66,7 +66,3 @@ By reducing churn, businesses can **retain more customers, increase lifetime val
 
 ---
 
- 
-
----
-⭐ If you found this project helpful, consider giving it a star!
