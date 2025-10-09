@@ -57,8 +57,8 @@ Models applied:
 - **Review Underused Offers**: Consider revising or discontinuing underperforming offers like C to optimize resources.
 
 **Demographic-Focused Tactics**
--**Special Engagement for Older Customers**: Older customers tend to churn more. Tailor support, communication, and loyalty perks to address their preferences and needs.
--**Marital Status Drives Retention**: Married customers have higher retention rates. Develop campaigns and incentives targeted toward this segment.
+- **Special Engagement for Older Customers**: Older customers tend to churn more. Tailor support, communication, and loyalty perks to address their preferences and needs.
+- **Marital Status Drives Retention**: Married customers have higher retention rates. Develop campaigns and incentives targeted toward this segment.
 
 **Data-Driven Actions**
 -**Use Churn Prediction Model for Proactive Outreach**: Apply the XGBoost model to identify high-risk customers and address their concerns before they leave.
