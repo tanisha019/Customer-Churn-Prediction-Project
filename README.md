@@ -61,12 +61,12 @@ Models applied:
 - **Marital Status Drives Retention**: Married customers have higher retention rates. Develop campaigns and incentives targeted toward this segment.
 
 **Data-Driven Actions**
--**Use Churn Prediction Model for Proactive Outreach**: Apply the XGBoost model to identify high-risk customers and address their concerns before they leave.
--**Monitor Key Drivers**: Track tenure, referrals, charges, dependent counts, and engagement features regularly—they are strong churn predictors.
+- **Use Churn Prediction Model for Proactive Outreach**: Apply the XGBoost model to identify high-risk customers and address their concerns before they leave.
+- **Monitor Key Drivers**: Track tenure, referrals, charges, dependent counts, and engagement features regularly—they are strong churn predictors.
 
 **Business Process Improvements**
--**Feedback Collection**: Regularly gather feedback from churned customers, with structured surveys on dissatisfaction and competition.
--**Continuous Model Updates**: Retrain the prediction model as new data comes in to keep insights and targeted interventions current.
+- **Feedback Collection**: Regularly gather feedback from churned customers, with structured surveys on dissatisfaction and competition.
+- **Continuous Model Updates**: Retrain the prediction model as new data comes in to keep insights and targeted interventions current.
 
 These recommendations are grounded in statistical analysis, machine learning predictions, and behavioral segmentation of your customers.
 By reducing churn, businesses can **retain more customers, increase lifetime value, and reduce acquisition costs**.
